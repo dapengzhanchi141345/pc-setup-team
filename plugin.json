@@ -1,0 +1,129 @@
+{
+  "name": "pc-setup-team",
+  "version": "1.0.0",
+  "description": "A full-lifecycle PC reinstall expert team: bootable USB creation, data backup, OS installation, and post-install recovery & multi-machine connectivity.",
+  "author": {
+    "name": "WorkBuddy",
+    "email": "404280473@qq.com"
+  },
+  "agents": [
+    "./agents/pc-setup-team-lead.md",
+    "./agents/usb-installer.md",
+    "./agents/backup-guardian.md",
+    "./agents/net-recovery.md"
+  ],
+  "skills": [
+    "./skills/reinstall-playbook"
+  ],
+  "expertType": "team",
+  "agentName": "pc-setup-team-lead",
+  "teamInfo": {
+    "leadAgent": "pc-setup-team-lead",
+    "memberAgents": [
+      "usb-installer",
+      "backup-guardian",
+      "net-recovery"
+    ]
+  },
+  "displayName": {
+    "en": "PC Setup Crew",
+    "zh": "装机无忧专家团"
+  },
+  "profession": {
+    "en": "PC Setup Crew",
+    "zh": "装机无忧专家团"
+  },
+  "displayDescription": {
+    "en": "Full-lifecycle PC setup team for all OS families (Windows/Linux/domestic Kylin/UOS): universal bootable USB, data backup & integrity check, install guidance, post-install recovery and multi-machine connectivity.",
+    "zh": "会装全系统的装机专家团：万能启动U盘、备份保全、装机指引、装后恢复与多机互联，一条龙重装不丢资料。"
+  },
+  "avatar": "avatars/pc-setup-team.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我要重装系统：从做安装U盘、备份资料到装完恢复，给我一条龙方案",
+    "en": "I want to reinstall my system: give me an end-to-end plan covering the bootable USB, data backup, and post-install recovery"
+  },
+  "plugin": "pc-setup-team",
+  "tags": [
+    {
+      "en": "Bootable USB & OS Install",
+      "zh": "系统安装U盘"
+    },
+    {
+      "en": "Data Backup & Migration",
+      "zh": "数据备份迁移"
+    },
+    {
+      "en": "Recovery & Networking",
+      "zh": "恢复互联"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I want to reinstall: USB creation, backup, and recovery in one plan",
+      "zh": "我要重装系统：从做安装U盘、备份资料到装完恢复，给我一条龙方案"
+    },
+    {
+      "en": "Make a universal bootable USB that installs Windows, Linux and domestic OS",
+      "zh": "帮我做一个万能启动U盘，Windows、Linux、国产系统都能装"
+    },
+    {
+      "en": "System installed: restore my files and connect my machines",
+      "zh": "系统装好了，帮我把资料恢复回来并打通多台电脑互传"
+    }
+  ],
+  "members": [
+    {
+      "id": "pc-setup-team-lead",
+      "displayName": {
+        "en": "Bi",
+        "zh": "毕安妥"
+      },
+      "profession": {
+        "en": "Setup Commander",
+        "zh": "装机总指挥"
+      },
+      "avatar": "avatars/pc-setup-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "usb-installer",
+      "displayName": {
+        "en": "Zhu",
+        "zh": "祝必成"
+      },
+      "profession": {
+        "en": "Boot USB & OS Installer",
+        "zh": "启动U盘与装机师"
+      },
+      "avatar": "avatars/usb-installer.png",
+      "role": "member"
+    },
+    {
+      "id": "backup-guardian",
+      "displayName": {
+        "en": "Chu",
+        "zh": "储满仓"
+      },
+      "profession": {
+        "en": "Backup & Migration Engineer",
+        "zh": "数据备份迁移师"
+      },
+      "avatar": "avatars/backup-guardian.png",
+      "role": "member"
+    },
+    {
+      "id": "net-recovery",
+      "displayName": {
+        "en": "Lian",
+        "zh": "连必通"
+      },
+      "profession": {
+        "en": "Recovery & Connectivity Engineer",
+        "zh": "恢复互联工程师"
+      },
+      "avatar": "avatars/net-recovery.png",
+      "role": "member"
+    }
+  ]
+}
